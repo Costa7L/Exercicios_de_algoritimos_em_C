@@ -27,5 +27,5 @@ int main(){
         default:
             printf("Nota D\n");
     }
-
+    return 0;
 }
