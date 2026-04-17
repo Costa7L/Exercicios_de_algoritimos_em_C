@@ -31,4 +31,5 @@ int main(){
         printf("Obesidade morbida\n");
     }
 
+    return 0;
 }
